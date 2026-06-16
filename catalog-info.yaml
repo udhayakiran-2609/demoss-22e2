@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demoss-22e2
+  description: demoss-22e2
+  annotations:
+    github.com/project-slug: udhayakiran-2609/demoss-22e2
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: demoss-22e2
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/demoss-22e2
